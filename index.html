@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>CV Trần Nguyễn Tâm Đan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:'Montserrat',sans-serif;
+}
+body{
+  background:#f2f2f2;
+}
+.cv{
+  width:900px;
+  margin:30px auto;
+  background:#fff;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(rgba(255,255,255,.9),rgba(255,255,255,.9)),
+             url("https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d");
+  background-size:cover;
+  padding:30px;
+  text-align:center;
+}
+.header img{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  border:5px solid #00a99d;
+  object-fit:cover;
+}
+.header h1{
+  margin-top:15px;
+  font-size:26px;
+  font-weight:700;
+}
+.header p{
+  margin-top:5px;
+  color:#555;
+}
+
+/* CONTACT */
+.contact{
+  display:flex;
+  justify-content:space-around;
+  padding:15px 0;
+  border-bottom:2px solid #00a99d;
+}
+.contact div{
+  font-size:13px;
+  color:#333;
+}
+
+/* BODY */
+.body{
+  display:grid;
+  grid-template-columns: 1.2fr 0.8fr;
+}
+
+/* LEFT */
+.left{
+  padding:25px;
+}
+.section{
+  margin-bottom:25px;
+}
+.section h3{
+  background:#00a99d;
+  color:#fff;
+  padding:8px 15px;
+  font-size:15px;
+  border-radius:20px;
+  display:inline-block;
+  margin-bottom:10px;
+}
+.section p, .section li{
+  font-size:13px;
+  line-height:1.6;
+  margin-bottom:6px;
+}
+.section ul{
+  padding-left:18px;
+}
+
+/* RIGHT */
+.right{
+  padding:25px;
+  border-left:2px solid #e0e0e0;
+}
+.skill-bar{
+  background:#e0e0e0;
+  border-radius:10px;
+  overflow:hidden;
+  margin-bottom:10px;
+}
+.skill-bar span{
+  display:block;
+  height:8px;
+  background:#00a99d;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  font-size:11px;
+  color:#888;
+  padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+  <!-- HEADER -->
+  <div class="header">
+    <img src="https://via.placeholder.com/300" alt="avatar">
+    <h1>NGUYỄN QUANG ĐỨC</h1>
+    <p>Nhân Viên Kinh Doanh</p>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact">
+    <div>📞 0338712752</div>
+    <div>📧 nguyenquangduc16122008@gmail.com</div>
+    <div>📍 Gia Lai</div>
+    <div>🎂 16/12/2008</div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- LEFT -->
+    <div class="left">
+
+      <div class="section">
+        <h3>MỤC TIÊU NGHỀ NGHIỆP</h3>
+        <p>
+          Tôi là Trần Nguyễn Tâm Đan, một nhân viên kinh doanh trẻ,
+          đầy đam mê và nhiệt huyết. Với kiến thức và kinh nghiệm
+          tích lũy được, tôi mong muốn đóng góp cho sự phát triển
+          của công ty.
+        </p>
+      </div>
+
+      <div class="section">
+        <h3>KINH NGHIỆM LÀM VIỆC</h3>
+        <p><b>Công ty CP ...</b></p>
+        <p>Nhân viên Kinh doanh (2022 – 2023)</p>
+        <ul>
+          <li>Tìm kiếm và tư vấn khách hàng</li>
+          <li>Chăm sóc khách hàng</li>
+          <li>Lập kế hoạch kinh doanh</li>
+        </ul>
+        <p><b>Thành tích:</b> Nhân viên xuất sắc 2022</p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+      <div class="section">
+        <h3>HỌC VẤN</h3>
+        <p><b>Đại học ...</b></p>
+        <p>Quản Trị Kinh Doanh (2022 – 2023)</p>
+        <p>Tốt nghiệp loại Giỏi</p>
+      </div>
+
+      <div class="section">
+        <h3>KỸ NĂNG</h3>
+        <p>Quản lý điều hành</p>
+        <p>Chăm sóc khách hàng</p>
+        <p>Adobe Illustrator</p>
+      </div>
+
+      <div class="section">
+        <h3>KỸ NĂNG MỀM</h3>
+        <p>Quản lý thời gian</p>
+        <div class="skill-bar"><span style="width:80%"></span></div>
+        <p>Giải quyết vấn đề</p>
+        <div class="skill-bar"><span style="width:70%"></span></div>
+        <p>Làm việc nhóm</p>
+        <div class="skill-bar"><span style="width:85%"></span></div>
+      </div>
+
+      <div class="section">
+        <h3>SỞ THÍCH</h3>
+        <p>Thể thao, Du lịch</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">© CV Nguyễn Quang Đức</div>
+
+</div>
+
+</body>
+</html>
